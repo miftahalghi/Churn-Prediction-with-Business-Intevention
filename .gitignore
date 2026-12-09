@@ -5,3 +5,6 @@ __pycache__/
 venv/
 .DS_Store
 *.ipynb_checkpoints
+
+
+notebook/Classification_Churn_Predictor_UPD_V2.ipynb
