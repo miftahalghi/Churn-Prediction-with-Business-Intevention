@@ -6,5 +6,9 @@ venv/
 .DS_Store
 *.ipynb_checkpoints
 
-
+# Artifacts of Experiments
 notebook/Classification_Churn_Predictor_UPD_V2.ipynb
+notebook/Classification_Churn_Predictor_UPD_V4.ipynb
+
+# Data files
+data/Telco-Customer-Churn.csv
